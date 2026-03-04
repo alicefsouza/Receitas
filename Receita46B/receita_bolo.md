@@ -46,5 +46,5 @@ Jogue por cima do chocolate picado.
 
 Espere 3 minutos e processe até que ela fique lisa.
 
-Jogue por cima do bolo.
+Jogue por cima do bolo!
 
